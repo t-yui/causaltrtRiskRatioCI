@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-24T14:59:24.011387Z",
+  "_captured_run_id": "r_273543cb747744b2bdb4167f73e57f6d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CAUSAL_EFFECTS has 3 observations and 3 variables.",
+    "NOTE: PROCEDURE IML used",
+    "NOTE: There were 1 observations read from the data set WORK.RR_CI."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

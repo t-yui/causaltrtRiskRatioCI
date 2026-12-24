@@ -1,0 +1,12 @@
+                                                   The Jenner System             14:59 Thursday, December 24, 2026     1
+
+ risk_pom1  risk_pom0 risk_ratio   var_pom1   var_pom0  var_ratio   low_ci      up_ci
+      0.42        0.3        1.4   0.001089   0.000841  0.0278329  1.0730154  1.7269846
+
+                                                   The Jenner System             14:59 Thursday, December 24, 2026     2
+
+                       risk_    risk_    risk_                                var_
+                Obs     pom1     pom0    ratio    var_pom1    var_pom0       ratio     low_ci      up_ci
+
+                 1      0.42     0.3      1.4     0.001089    0.000841    0.027833    1.07302    1.72698
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_causaltrtRiskRatioCI",
+  "source_file": "causaltrtRiskRatioCI.sas",
+  "source_blob_sha": "9276ce3c85ca69b8a625336ee08b51bbc93a2b97",
+  "source_commit": "c25929405891f4b89783a930aedb94d05fc3a1db",
+  "notes": "Macro file byte-identical; appended a mock CausalEffects dataset (3 rows) and a call plus PROC PRINT."
+}
